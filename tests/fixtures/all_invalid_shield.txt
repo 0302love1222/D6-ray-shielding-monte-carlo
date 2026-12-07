@@ -1,0 +1,4 @@
+# case_id material mu_per_cm thickness_cm photon_num
+bad_mu lead 0.000 10.0 50000
+bad_material steel 0.240 10.0 50000
+bad_thick iron 0.240 0.0 50000

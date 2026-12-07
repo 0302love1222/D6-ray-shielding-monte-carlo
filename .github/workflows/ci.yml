@@ -1,0 +1,23 @@
+name: C99 build and tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build and test
+        run: |
+          make all
+          make test
+          make run
+          test -f transmit_result.csv
+          test -f converge.csv
+          test -f lcg_report.txt
+          test "$(($(wc -l < converge.csv) - 1))" -eq 10

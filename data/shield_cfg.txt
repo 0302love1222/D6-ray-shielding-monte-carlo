@@ -1,0 +1,10 @@
+# case_id material mu_per_cm thickness_cm photon_num
+lead_5 lead 0.780 5.0 50000
+lead_10 lead 0.780 10.0 50000
+lead_20 lead 0.780 20.0 50000
+iron_10 iron 0.240 10.0 50000
+concrete_30 concrete 0.092 30.0 50000
+bad_mu lead -0.780 8.0 50000
+far_thick iron 0.240 500.0 50000
+bad_n water 0.070 12.0 99999999
+broken water NA 10.0 50000

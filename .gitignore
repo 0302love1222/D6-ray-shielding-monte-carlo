@@ -1,0 +1,18 @@
+# Build products
+build/
+*.exe
+*.o
+*.obj
+
+# Runtime output
+transmit_result.csv
+converge.csv
+lcg_report.txt
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
